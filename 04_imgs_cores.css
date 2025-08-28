@@ -1,1 +1,17 @@
-/* Digitação (Aqui) */
+h1{
+    /*      Offset-x    offset-y    blur    color*/
+    text-shadow: 5px 2px 5px #000000;
+    
+}
+
+img{
+    border-radius: 5px ;
+    border: 3px solid red;
+    transition: transform 0.3;
+}
+
+img:hover{
+    transform: translateY(-20px);
+    border-color: blue;
+    opacity: 0.3;
+}
